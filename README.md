@@ -30,7 +30,6 @@ Currently exploring the intersection of physics, programming, and visualization,
 **Domain:**
 
 * Physics simulations
-* Concept visualization
 
 ---
 
