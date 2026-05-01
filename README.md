@@ -33,6 +33,14 @@ Currently exploring the intersection of physics, programming, and visualization,
 
 ---
 
+## 📈 Goals
+
+* Build more advanced physics simulations
+* Explore 3D visualization using Three.js
+* Contribute to research-oriented computational projects
+
+---
+
 ## 🚀 Projects
 
 ### 📌 Projectile Motion Simulation
@@ -57,14 +65,6 @@ A simulation of Lissajous figures to explore frequency ratios and phase differen
 
 🧩 Quantum Computing Simulation Project
 Exploring quantum concepts through interactive and visual computational models.
-
----
-
-## 📈 Goals
-
-* Build more advanced physics simulations
-* Explore 3D visualization using Three.js
-* Contribute to research-oriented computational projects
 
 ---
 
